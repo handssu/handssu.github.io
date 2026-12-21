@@ -1,7 +1,7 @@
 ---
-layout: home
-list_title: 학습 기록
+layout: base
 ---
+<div class="home" markdown="0">
 {% assign portrait = site.static_files | where: "path", "/assets/profile.jpg" | first %}
 <section class="intro" aria-labelledby="name">
   {% if portrait %}<img class="portrait" src="{{ portrait.path | relative_url }}" alt="손수경 프로필 사진" width="102" height="102">{% endif %}
@@ -40,4 +40,4 @@ list_title: 학습 기록
   </details>
 </section>
 
-<div id="posts"></div>
+</div>
