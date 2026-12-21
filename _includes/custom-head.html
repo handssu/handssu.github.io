@@ -11,7 +11,10 @@ try {
 body {margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
 .wrapper {max-width:740px;margin:auto;padding:0 24px}
 .bar,.bar nav {display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-.bar {justify-content:space-between;padding-block:12px;gap:6px}
+.bar {padding-block:12px;gap:6px}
+/* Minima의 float 정리용 가상 요소가 flex 항목을 차지하지 않도록 처리 */
+.wrapper.bar::after {content:none}
+.bar nav {margin-inline-start:auto;justify-content:flex-end}
 .site-header {border-top:5px solid var(--ink);border-bottom:1px solid var(--line);min-height:0}
 .site-footer {border-top:1px solid var(--line);padding:15px 0}
 .site-header .site-title,.site-title:visited {font-size:23px;letter-spacing:-.05em;font-weight:500;line-height:1.6;color:var(--ink)}
@@ -36,7 +39,7 @@ details[open] summary:after {content:"−"}
 details p {margin:0 0 16px}
 .post-list {padding:0;list-style:none}
 .home .post-link {font-size:20px}
-#work,#posts {scroll-margin-top:20px}
+#work {scroll-margin-top:20px}
 pre,code,.highlight,.highlight pre,table th,table tr:nth-child(even) {background:var(--soft);color:var(--ink);border-color:var(--line)}
 pre {overflow:auto;white-space:pre}
 table,table td,table th {color:var(--ink);border-color:var(--line)}
@@ -46,7 +49,6 @@ table,table td,table th {color:var(--ink);border-color:var(--line)}
  .wrapper {padding-inline:18px}
  .bar nav {gap:16px}
  .site-header .bar nav {width:100%}
- #mode {margin-left:auto}
  .portrait {width:72px;height:72px}
  .intro,summary {font-size:16px}
  .intro br {display:block}
