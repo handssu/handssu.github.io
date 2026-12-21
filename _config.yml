@@ -1,6 +1,7 @@
-title: Son Su Gyoung's blog
+title: 손수경의 보안 기록
+lang: ko
 author:
-  name: Son Su Gyoung
+  name: 손수경
   email: skanjoy@naver.com
 
 futrue: true
@@ -8,7 +9,7 @@ futrue: true
 # The `>` after `description:` means to ignore line-breaks until next key.
 # If you want to omit the line-break after the end of text, use `>-` instead.
 description: >
-  A student who want to be security expert for protect other’s information(also happiness)
+  시스템과 클라우드 보안을 공부하며 실험하고 배운 내용을 기록합니다.
 
 # Build settings
 
@@ -44,7 +45,8 @@ minima:
   # solarized-light	   Light variant of solarized color scheme.
   # solarized-dark	   Dark variant of solarized color scheme.
   # solarized	         Adaptive skin for solarized color scheme skins.
-  skin: dark
+  skin: classic
+  date_format: "%Y년 %-m월 %-d일"
   
   # Minima date format.
   # The default value is "%b %d, %Y" (e.g. Nov 14, 2023) 
