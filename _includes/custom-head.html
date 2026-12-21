@@ -1,6 +1,55 @@
-{% comment %}
-  Placeholder to allow defining custom head, in principle, you can add anything here, e.g. favicons:
-
-  1. Head over to https://realfavicongenerator.net/ to add your own favicons.
-  2. Customize default _includes/custom-head.html in your source directory and insert the given code snippet.
-{% endcomment %}
+<script>
+try {
+  const mode = localStorage.getItem('handssu-mode');
+  if (mode === 'light' || mode === 'dark') document.documentElement.dataset.mode = mode;
+} catch {}
+</script>
+<style>
+:root {--bg:#fff;--ink:#202833;--dim:#586779;--link:#185ba4;--line:#dbe2e9;--soft:#f2f6fb;color-scheme:light}
+:root[data-mode=dark] {--bg:#151a21;--ink:#e7ecf4;--dim:#aab9ca;--link:#8dc5ff;--line:#364250;--soft:#222c38; color-scheme:dark;}
+@media(prefers-color-scheme:dark){:root:not([data-mode]){--bg:#151a21;--ink:#e7ecf4;--dim:#aab9ca;--link:#8dc5ff;--line:#364250;--soft:#222c38; color-scheme:dark;}}
+body {margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wrapper {max-width:740px;margin:auto;padding:0 24px}
+.bar,.bar nav {display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.bar {justify-content:space-between;padding-block:12px;gap:6px}
+.site-header {border-top:5px solid var(--ink);border-bottom:1px solid var(--line);min-height:0}
+.site-footer {border-top:1px solid var(--line);padding:15px 0}
+.site-header .site-title,.site-title:visited {font-size:23px;letter-spacing:-.05em;font-weight:500;line-height:1.6;color:var(--ink)}
+a,a:visited,.kicker {color:var(--link);text-decoration:none}
+a:hover {color:var(--link);text-decoration:underline}
+.bar nav a,.bar nav a:visited {color:var(--ink);font-size:15px}
+#mode {font:inherit;font-size:14px;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:20px;padding:4px 12px;cursor:pointer}
+:focus-visible {outline:2px solid var(--link);outline-offset:4px}
+.page-content {padding:36px 0}
+.intro {display:flow-root;font-size:18px}
+.portrait {float:right;object-fit:cover;border-radius:50%;margin:10px 0 16px 20px}
+.intro h1 {font-size:38px;font-weight:650;margin:0 0 12px;letter-spacing:-.04em;line-height:1.35}
+.kicker {font-weight:600;font-size:15px;margin:0 0 6px}
+.meta,.post-meta,.site-footer,blockquote {font-size:14px;color:var(--dim)}
+.home h2,.home .post-list-heading {font-weight:600;letter-spacing:-.035em;font-size:23px;margin:32px 0 14px}
+details {border-top:1px solid var(--line)}
+details:last-child {border-bottom:1px solid var(--line)}
+summary {display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer;font-size:18px;color:var(--link);font-weight:550;padding:15px 0;list-style:none}
+summary::-webkit-details-marker {display:none}
+summary:after {content:"+";font:22px system-ui}
+details[open] summary:after {content:"−"}
+details p {margin:0 0 16px}
+.post-list {padding:0;list-style:none}
+.home .post-link {font-size:20px}
+#work,#posts {scroll-margin-top:20px}
+pre,code,.highlight,.highlight pre,table th,table tr:nth-child(even) {background:var(--soft);color:var(--ink);border-color:var(--line)}
+pre {overflow:auto;white-space:pre}
+table,table td,table th {color:var(--ink);border-color:var(--line)}
+[data-mode=dark] .highlight span {color:inherit}
+@media(prefers-color-scheme:dark){:root:not([data-mode]) .highlight span{color:inherit}}
+@media(max-width:570px){
+ .wrapper {padding-inline:18px}
+ .bar nav {gap:16px}
+ .site-header .bar nav {width:100%}
+ #mode {margin-left:auto}
+ .portrait {width:72px;height:72px}
+ .intro,summary {font-size:16px}
+ .intro br {display:block}
+ .page-content {padding:25px 0}
+}
+</style>
