@@ -16,7 +16,7 @@ layout: base
   <details open>
     <summary>LLM-Based Container Vulnerability Assessment With and Without Application Source Code: A Case Study</summary>
     <p class="meta">2026 · MobiSec 국제학술대회 · 제1저자</p>
-    <p><strong>소스 코드가 있으면 컨테이너 취약점 판단이 달라질까?</p>
+    <p><strong>소스 코드가 있으면 컨테이너 취약점 판단이 달라질까?</strong></p>
     <p>세 애플리케이션의 취약점 6건을 두 조건에서 각각 다섯 번 평가했습니다. 이미지에서 추출한 자료를 제공했을 때 언어 모델이 판단을 보류한 비율은 46.4%였고, 소스 코드와 문서를 제공했을 때는 10.0%였습니다.</p>
     <p>총 60회 중 인용 검증을 통과한 58회를 분석했습니다. 같은 결론에도 근거가 달라졌고, 실제로 영향을 받는다고 확인된 사례가 없어 탐지 정확도는 평가할 수 없었습니다.</p>
   </details>
